@@ -1773,8 +1773,8 @@ class _ProductDetailScreenState extends State<ProductDetailScreen> {
                             : 'Out of Stock',
                         style: TextStyle(
                           color: product.isAvailable && product.stock > 0
-                              ? Colors.green
-                              : Colors.red,
+                              ? Colors.black12
+                              : const Color.fromARGB(255, 201, 25, 12),
                           fontWeight: FontWeight.bold,
                         ),
                       ),
